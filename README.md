@@ -4,6 +4,7 @@
 
 | 游戏 | 路径 |
 |---|---|
+| 她听见风 She Hears the Wind（无字双人旅程） | `games/hearwind/` |
 | 流光琴键 Keyfall Duo（钢琴音游） | `games/keyfall/` |
 | 雾海舰影 Fog of Fleets（实时海战） | `games/fogfleets/` |
 
